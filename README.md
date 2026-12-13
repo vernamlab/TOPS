@@ -2,7 +2,7 @@
 
 TOPS brings together three FPGA hardware security research projects that study how changes in supply voltage, temperature, and clock behavior affect side-channel leakage and fault susceptibility.
 
-For more information, see [our workshop paper](./paper.pdf), accepted at the **OPTIMIST workshop**, co-located with **CHES 2026**.
+For more information, see [our workshop paper](./Paper.pdf), accepted at the **OPTIMIST workshop**, co-located with **CHES 2026**.
 
 ## Repository structure
 
