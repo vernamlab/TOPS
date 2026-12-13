@@ -4,15 +4,17 @@ TOPS brings together three FPGA hardware security research projects that study h
 
 For more information, see [our workshop paper](./Paper.pdf), accepted at the **OPTIMIST workshop**, co-located with **CHES 2026**.
 
-## Repository structure
+## Repository Structure
 
-Each project has its own README with hardware requirements, setup instructions, and usage examples. Follow the project links below to get started.
+TOPS consists of three independent research projects. Each project
+includes a dedicated README describing its implementation, hardware
+requirements, experimental setup, and usage instructions.
 
-| Project | Research focus | Contents |
-| --- | --- | --- |
-| [Chypnosis](./Chypnosis/) | How undervolting affects static side-channel leakage on FPGAs | ChipWhisperer-Lite sweep scripts and OpenTitan UART tools |
-| [Chypothermia](./Chypothermia/) | How low temperatures slow or stop FPGA clocks and enable static side-channel analysis | Cryogenic measurement notebooks |
-| [GlitchSnipe](./GlitchSnipe/) | How the frequency response of the power delivery network (PDN) affects where voltage faults occur on an FPGA | PDN profiling, time-to-digital converter (TDC) maps, and AES fault injection experiments |
+| Project | Research Focus | Repository Contents |
+|---|---|---|
+| [Chypnosis](./Chypnosis/) | Undervolting-based static side-channel analysis | Voltage and frequency sweep notebooks, SRAM data-retention analysis, impedance analysis, visualization scripts, and OpenTitan AES UART control scripts |
+| [Chypothermia](./Chypothermia/) | Cryogenic clock freezing for static side-channel analysis | RTL designs, Vivado IP, Libero components, FPGA constraints, UART interfaces, and measurement notebooks for AMD and Microchip FPGAs |
+| [GlitchSnipe](./GlitchSnipe/) | Frequency-dependent localized voltage fault injection | PDN characterization, distributed TDC profiling, FPGA designs and constraints, spatial sensitivity analysis, and AES-128 differential fault analysis notebooks |
 
 ## Citation
 
